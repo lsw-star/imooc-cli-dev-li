@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>轮播图 Demo</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main>
+      <h1>轮播图示例</h1>
+
+      <section
+        class="carousel"
+        role="region"
+        aria-label="图片轮播"
+      >
+        <div class="carousel__viewport" id="carousel-viewport" aria-live="polite">
+          <div class="carousel__track" id="carousel-track">
+            <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label="第 1 张，共 5 张">
+              <img src="https://picsum.photos/seed/slide1/1200/600" alt="风景 1" />
+            </div>
+            <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label="第 2 张，共 5 张">
+              <img src="https://picsum.photos/seed/slide2/1200/600" alt="风景 2" />
+            </div>
+            <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label="第 3 张，共 5 张">
+              <img src="https://picsum.photos/seed/slide3/1200/600" alt="风景 3" />
+            </div>
+            <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label="第 4 张，共 5 张">
+              <img src="https://picsum.photos/seed/slide4/1200/600" alt="风景 4" />
+            </div>
+            <div class="carousel__slide" role="group" aria-roledescription="slide" aria-label="第 5 张，共 5 张">
+              <img src="https://picsum.photos/seed/slide5/1200/600" alt="风景 5" />
+            </div>
+          </div>
+        </div>
+
+        <div class="carousel__controls">
+          <button class="carousel__btn" id="prev-btn" aria-controls="carousel-viewport" aria-label="上一张">‹</button>
+          <button class="carousel__btn" id="next-btn" aria-controls="carousel-viewport" aria-label="下一张">›</button>
+        </div>
+        <div class="carousel__dots" id="carousel-dots" aria-label="轮播指示器"></div>
+      </section>
+    </main>
+
+    <script src="./script.js"></script>
+  </body>
+  </html>
+
